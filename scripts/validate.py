@@ -23,7 +23,6 @@ INDEX_FILE = REPOSITORY_ROOT / "README.md"
 FILES_LINKING_TO_PRINCIPLES = [
     REPOSITORY_ROOT / "README.md",
     REPOSITORY_ROOT / "MAINTAINING.md",
-    REPOSITORY_ROOT / "evals" / "README.md",
 ]
 
 # matches "P501" and "J601"; does not match "P02" or "P802"

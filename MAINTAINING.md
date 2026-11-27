@@ -69,6 +69,7 @@ principle, whatever its resemblance to a retired one.
 | J303 | — | The model keeps list items in one form without a rule. |
 | J401 | — | "が" that joins clauses is natural Japanese, and the model used none that misled the reader (0 in 128 sentences). |
 | J501 | P501 | It repeated P501. |
+| J502 | P502 | It repeated P502, and its call for a Japanese "呼び名" may have led the model to replace loanwords with kanji. |
 | J503 | P502 | It repeated P502. |
 | J504 | P502 | Spelling out every abbreviation added noise; P502 explains a term only when the reader needs it. |
 | J505 | P502 | P502 covers names written as their owners write them. |
